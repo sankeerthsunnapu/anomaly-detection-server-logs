@@ -144,6 +144,17 @@ Input (B, 20, 30)
 
 ---
 
+## Screenshots
+
+### Anomaly Detection UI
+![Upload and Detect](screenshots/detect.png)
+
+### Training Curves
+![Training Curves](screenshots/training_curves.png)
+
+---
+
+
 ## How to Run
 
 ### 1. Install Dependencies
